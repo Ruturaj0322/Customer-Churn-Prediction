@@ -77,59 +77,8 @@ Hyperparameter tuning was performed using **GridSearchCV** to obtain the best-pe
 
 ---
 
-## Project Structure
 
-```
-Customer-Churn-Prediction/
-│
-├── app.py
-├── Customer_Churn_Prediction.ipynb
-├── customer_churn_data.csv
-├── model.pkl
-├── scaler.pkl
-├── requirements.txt
-├── README.md
-└── .gitignore
-```
 
----
-
-## Installation
-
-Clone the repository
-
-```bash
-git clone https://github.com/<your-github-username>/Customer-Churn-Prediction.git
-```
-
-Move into the project directory
-
-```bash
-cd Customer-Churn-Prediction
-```
-
-Install the required libraries
-
-```bash
-pip install -r requirements.txt
-```
-
-Run the Streamlit application
-
-```bash
-streamlit run app.py
-```
-
----
-
-## Future Improvements
-
-- Deploy the application on Streamlit Community Cloud.
-- Improve model performance using advanced ensemble techniques.
-- Add explainable AI (SHAP/LIME) for prediction interpretation.
-- Include additional customer features to improve prediction accuracy.
-
----
 
 ## Author
 
